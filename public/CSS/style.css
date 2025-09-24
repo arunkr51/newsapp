@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+}
+.background{
+    background:linear-gradient(to right, gray, dimgray, black) ;
+}
+
+/* .active{
+    border-bottom: 2px solid white; 
+    background-color: gray;
+} */
+
+.card-img-top{
+    height: 150px;
+    width: 100%;
+}
+
+
+.card-title{
+    font-size: 0.9rem;
+    font-weight: bold;
+    height: 50px;
+    overflow: hidden;
+}
+.source-date{
+    display: flex;
+    justify-content: space-between; 
+}
+
+.source-date p{
+    font-size: 0.7rem;
+    height: 10px;
+}
+.card-text{
+    font-size: 0.9rem;
+    height: 150px;
+     overflow: hidden;
+}
