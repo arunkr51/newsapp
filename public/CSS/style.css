@@ -1,38 +1,132 @@
-*{
-    margin: 0;
-}
-.background{
-    background:linear-gradient(to right, gray, dimgray, black) ;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* .active{
-    border-bottom: 2px solid white; 
-    background-color: gray;
-} */
+body {
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
 
-.card-img-top{
+.background {
+  background: linear-gradient(to right, #555, #333, #000);
+}
+
+/* NAVBAR */
+.navbar-brand {
+  font-size: 1.4rem;
+}
+
+.search-box input {
+  min-width: 140px;
+}
+
+/* CARD */
+.news-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+}
+
+.news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.card-img-top {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.news-title {
+  font-size: 1rem;
+  font-weight: bold;
+  min-height: 40px;
+  overflow: hidden;
+}
+
+.news-desc {
+  font-size: 0.9rem;
+  max-height: 110px;
+  overflow: hidden;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .card-img-top {
     height: 150px;
-    width: 100%;
+  }
+  .navbar-brand {
+    font-size: 1.2rem;
+  }
 }
 
-
-   .card-title{
+@media (max-width: 480px) {
+  .card-img-top {
+    height: 130px;
+  }
+  .news-title {
     font-size: 0.9rem;
-    font-weight: bold;
-    height: 50px;
-    overflow: hidden;
-}
-.source-date{
-    display: flex;
-    justify-content: space-between; 
+  }
 }
 
-.source-date p{
-    font-size: 0.7rem;
-    height: 10px;
+
+
+/* Highlight active item with rounded background (no underline) */
+.nav-active {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #fff !important;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 6px 12px;
 }
-.card-text{
-    font-size: 0.9rem;
-    height: 150px;
-     overflow: hidden;
+
+/* Dropdown active item styling */
+.nav-active-dropdown {
+  background-color: rgba(0,0,0,0.06) !important;
+  font-weight: 700;
+}
+
+/* keep hover subtle */
+.nav-link:hover {
+  color: #f2f2f2 !important;
+}
+
+
+
+.nav-active {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #fff !important;
+  font-weight: 700;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+
+.theme-dropdown {
+  background: #222;
+  border: 1px solid #444;
+}
+
+.theme-dropdown .dropdown-item {
+  color: #eee;
+}
+
+.theme-dropdown .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+.nav-active-dropdown {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  color: #fff !important;
+  font-weight: 700;
+}
+
+.lang-select {
+  width: 120px;
+  background: #000;
+  color: #fff;
+  border: 1px solid #555;
 }
